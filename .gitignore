@@ -1,0 +1,9 @@
+# API KEY
+.env
+API_KEY*
+
+# Data File
+crypto_prices.json
+
+# Python Cache
+*.pyc
